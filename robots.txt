@@ -1,3 +1,46 @@
+# robots.txt de marcelocoutinho.net.br
+# Política: o site é público e de caráter informativo. Rastreadores de busca e de assistentes
+# de IA que consultam a web em nome do usuário estão liberados, para que o conteúdo possa ser
+# encontrado, resumido e citado com link. Nenhum dado de paciente existe no site.
+# Fontes oficiais: developers.openai.com/api/docs/bots, support.claude.com (rastreadores da
+# Anthropic) e developers.google.com/search/docs/fundamentals/gen-ai-controls.
+
+# --- Busca e consulta em tempo real (afetam presença nas respostas) ---
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# --- Treinamento de modelos (decisão editorial do titular; não é necessária para aparecer em buscas) ---
+# Valores atuais: liberado. Para impedir o uso para treinamento, troque "Allow: /" por "Disallow: /"
+# nos três blocos abaixo. Isso não remove o site da busca do ChatGPT, do Claude ou do Google.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# --- Demais rastreadores ---
 User-agent: *
 Allow: /
+
 Sitemap: https://marcelocoutinho.net.br/sitemap.xml
